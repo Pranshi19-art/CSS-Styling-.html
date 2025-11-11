@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Demonstration</title>
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            background-color: #f3e8ff;
+            /* Light lavender */
+            font-family: Arial, sans-serif;
+        }
+
+        h1 {
+            color: #4b0082;
+            text-align: center;
+        }
+
+        /* Class Selector */
+        .highlight {
+            color: #ff006e;
+            font-weight: bold;
+        }
+
+        /* ID Selector */
+        #special-note {
+            background: #ffffcc;
+            border-left: 5px solid #ff006e;
+            padding: 8px;
+            margin: 10px 0;
+        }
+
+        table {
+            width: 60%;
+            margin: auto;
+            border-collapse: collapse;
+        }
+
+        th,
+        td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: center;
+        }
+
+        th {
+            background: #cdb4db;
+        }
+    </style>
+
+    <!-- Linking External CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <h1>Embedding of CSS in HTML</h1>
+
+    <p id="special-note">This box is styled using an <strong>ID selector</strong>.</p>
+
+    <!-- Inline CSS Example -->
+    <p style="color: #0077b6; font-size: 18px;">
+        This line uses <span class="highlight">INLINE CSS</span>.
+    </p>
+
+    <h3>Types of CSS Embedding</h3>
+    <table>
+        <tr>
+            <th>Type</th>
+            <th>Where is it Written?</th>
+            <th>Example</th>
+        </tr>
+        <tr>
+            <td>Inline CSS</td>
+            <td>Inside the HTML tag</td>
+            <td><code>&lt;p style="color:red"&gt;</code></td>
+        </tr>
+        <tr>
+            <td>Internal CSS</td>
+            <td>Inside &lt;style&gt; tag in &lt;head&gt;</td>
+            <td><code>&lt;style&gt; p{color:red} &lt;/style&gt;</code></td>
+        </tr>
+        <tr>
+            <td>External CSS</td>
+            <td>Written in .css file</td>
+            <td><code>&lt;link rel="stylesheet"&gt;</code></td>
+        </tr>
+    </table>
+
+    <h3>Properties and Values</h3>
+    <p>Example: <code>color: blue;</code></p>
+
+    <h3>Comments in CSS</h3>
+    <p>Example: <code>/* This is a comment */</code></p>
+
+    <h3>Selectors</h3>
+    <ul>
+        <li><strong>Element Selector</strong> → h1, p, body</li>
+        <li><strong>Class Selector</strong> → .highlight</li>
+        <li><strong>ID Selector</strong> → #special-note</li>
+    </ul>
+
+</body>
+
+</html>
